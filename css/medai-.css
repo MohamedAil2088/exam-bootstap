@@ -1,0 +1,289 @@
+/* Small devices */
+@media (min-width: 576px) {
+
+.dropdown-menu[data-bs-popper] {
+    width: 300px !important;
+    left: -15% !important;
+}
+
+.h-pile{
+    position: relative;
+}
+.h-pile::after{
+    content: "";
+    position: absolute;
+    width: 55px;
+    height: 3px;
+    top: 12%;
+    left: 77%;
+    background-image: linear-gradient(to right, #7C3AED , transparent);
+}
+.h-pile::before{
+    content: "";
+    position: absolute;
+    width: 55px;
+    height: 3px;
+    top: 12%;
+    right: 77%;
+    background-image: linear-gradient(to right, transparent,#7C3AED);
+}
+
+}  /* ← هنا بس القوس اللي يقفل ميديا 576 */
+
+
+/* Medium devices */
+@media (min-width: 768px) {
+
+.h-pile{
+    position: relative;
+}
+.h-pile span{
+    border-color:#7C3AED !important;
+    background-color: #F5F3FF;
+    color: #7C3AED !important;
+}
+
+.h-pile::after{
+    content: "";
+    position: absolute;
+    width: 55px;
+    height: 3px;
+    top: 12%;
+    left: 80%;
+    background-image: linear-gradient(to right, #7C3AED , transparent);
+}
+.h-pile::before{
+    content: "";
+    position: absolute;
+    width: 55px;
+    height: 3px;
+    top: 12%;
+    right: 80%;
+    background-image: linear-gradient(to right, transparent,#7C3AED);
+}
+
+}
+/* // Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { 
+.home{
+    position: relative !important;
+}
+.home::after{
+    content: "";
+    position: absolute ;
+    width: 77%;
+    height: 2px;
+    bottom: 5px;
+    left: 7px;
+    background-color: #7C3AED;
+    
+}
+.my-hover-1::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    left: 8px;
+    height: 2px;
+    bottom: 5px;
+    background-color: #7C3AED;
+    transition: width 0.6s,;
+    -webkit-transition: width 0.6s;
+    -moz-transition: width 0.6s;
+    -ms-transition: width 0.6s;
+    -o-transition: width 0.6s;
+}
+.my-hover-1:hover::after{
+  width: 72%;
+  transition: width 0.6s,;
+    -webkit-transition: width 0.6s;
+    -moz-transition: width 0.6s;
+    -ms-transition: width 0.6s;
+    -o-transition: width 0.6s;
+}
+.my-hover-2::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    left: 7px;
+    height: 2px;
+    bottom: 5px;
+    background-color: #7C3AED;
+}
+.my-hover-2:hover::after{
+  width: 82%;
+  transition: width 0.6s,;
+    -webkit-transition: width 0.6s;
+    -moz-transition: width 0.6s;
+    -ms-transition: width 0.6s;
+    -o-transition: width 0.6s;
+}
+.my-hover-3::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    left: 7px;
+    height: 2px;
+    bottom: 5px;
+    background-color: #7C3AED;
+}
+.my-hover-3:hover::after{
+  width: 90%;
+  transition: width 0.6s,;
+    -webkit-transition: width 0.6s;
+    -moz-transition: width 0.6s;
+    -ms-transition: width 0.6s;
+    -o-transition: width 0.6s;
+}
+.my-hover-4::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    left: 7px;
+    height: 2px;
+    bottom: 5px;
+    background-color: #7C3AED;
+}
+.my-hover-4:hover::after{
+  width: 72%;
+  transition: width 0.6s,;
+    -webkit-transition: width 0.6s;
+    -moz-transition: width 0.6s;
+    -ms-transition: width 0.6s;
+    -o-transition: width 0.6s;
+}
+.my-hover-5::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    left: 7px;
+    height: 2px;
+    bottom: 5px;
+    background-color: #7C3AED;
+}
+.my-hover-5:hover::after{
+  width: 85%;
+  transition: width 0.6s,;
+    -webkit-transition: width 0.6s;
+    -moz-transition: width 0.6s;
+    -ms-transition: width 0.6s;
+    -o-transition: width 0.6s;
+}
+.dropdown-menu[data-bs-popper] {
+    width: auto !important;
+    left: -700% !important;   
+}
+.w-lg-75{
+  width: 60%;
+  margin-left: 20%;
+  text-align: center;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 12px 14px;
+  grid-template-areas:
+    "location location location location location location type type type price price price"
+    "any-select any-select any-select any-select any-select any-select count count count count count count"
+    "btn btn btn btn btn btn btn btn btn btn btn btn";
+}
+
+.location { grid-area: location; }
+.type { grid-area: type; }
+.price { grid-area: price; }
+.any-select { grid-area: any-select; }
+.count { grid-area: count; }
+.form-btn { grid-area: btn; }
+.form-grid{
+  width: 70%;
+}
+.card{
+    height: 80% !important;
+    overflow-y:hidden ;
+}
+.btn-card-lg button{
+    width: 20% !important;
+    margin-top: -12%;
+}
+.icon-card {
+    margin-right: -35% !important;
+}
+
+.img-nav img{
+    width: 80% !important;
+    
+}
+.contant-tab{
+    margin-left: 10%;
+}
+.rate-right{
+    top: 75% !important;
+    right: 15% !important;
+    box-shadow: 1px 1px 3px;
+}
+.m-center{
+    margin-left: 27% !important;
+}
+.accordion-item{
+    width:60% !important     ;
+    margin-inline: auto !important;
+    box-shadow: 1px 1px 1px !important;
+    padding: 10px;
+}
+.frist,.last{
+    width: 100%;
+}
+.frist input,.last input{
+    width: 100%;
+}
+.my-container-lg{
+    width: 80% !important;
+}
+.last input{
+    margin-left: 10px;
+}
+.email,.phone{
+    width: 100%;
+}
+.email input,.phone input{
+    width: 100%;
+}
+.phone input{
+    margin-left: 10px;
+}
+.grid-2 {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: auto;
+  gap: 10px 10px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    
+    "contact-information contact-information contact-information contact-information contact-information my-form my-form my-form my-form my-form my-form"
+    "contact-information contact-information contact-information contact-information contact-information my-form my-form my-form my-form my-form my-form"
+    "with-us with-us with-us with-us with-us my-form my-form my-form my-form my-form my-form";
+}
+
+
+
+.contact-information { grid-area: contact-information; }
+
+.with-us { grid-area: with-us; }
+
+.my-form { grid-area: my-form; }
+
+.contact-information{
+    width: 70% !important;
+    margin-left: 23%;
+    margin-top: -30px;
+    padding: 10px !important;
+}
+.with-us{
+    width: 80% !important;
+    margin-left: 20%;
+    margin-bottom: 25px;
+}
+.tx{
+    text-align: center;
+    margin-left: -70px !important;
+}
+}
